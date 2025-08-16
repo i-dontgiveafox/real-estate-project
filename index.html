@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap" rel="stylesheet">
+    
+    <!-- Boxicons -->
+     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <title>Marci Metzger Homes</title>
+</head>
+<body>
+    
+    <section class="home">
+        <video autoplay muted loop playsinline class="background-video">
+            <source src="images/real-estate2.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+
+        </video>
+
+        <div class="nav-bar">
+            <img id="navLogo" src="images/logo.png" alt="Marci Metzger Logo" class="nav-bar__logo">
+            <!--<h3 class="nav-bar__title">MARCI METZGER</h3>-->
+            <div class="nav-bar__main-menu">
+                <span class="nav-bar__menu-btn" onclick="openMenu()">&#9776;</span>
+                <ul class="nav-bar__menu-list" id="menu">
+                    <span class="nav-bar__close-btn" onclick="closeMenu()">&#9747;</span>
+                    <li class="nav-bar__menu-item">Home</li>
+                    <li class="nav-bar__menu-item">Listing</li>
+                    <li class="nav-bar__menu-item">Let's Move</li>
+                    <li class="nav-bar__menu-item">About</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="home__header">
+            <div class="reveal">
+                <h1 class="home__title">Marci Metzger HOMES</h1>
+                <h3 class="home__description">Pahrump Realtor</h3>
+                <button class="home__cta-button" onclick="location.href='https://www.marcihomes.com'">Call Now</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="home__content">
+        <div class="reveal">
+            <div class="flex-container">
+                <div class="flex-container__item-right">
+                    <h1 class="home__realtor-name">ABOUT MARCI</h1>
+                    <p class="home__realtor-description">Marci was a <span class="home__highlight">REALTOR</span>, then licensed Broker, in Washington State. Now, she is enjoying the sunshine, and helping clients in Southern Nevada. Having helped buyers and sellers in many markets since 1995, she is a wealth of knowledge.</p>
+                    <!--<span class="home__realtor-subtitle">Trusted realtor for almost 30 years!</span>-->
+                    <button class="home__learn-more-btn">Learn More</button>
+                </div>
+
+                <div class="flex-container__item-left">
+                    <img class="vc-image-1" src="images/marci.png" alt="Home Image" class="home-image">
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="section__partners">
+        <div class="reveal">
+            <div class="section__title-container">
+                <h1>Trusted Real Estate Partners</h1>
+            </div>
+            <div class="section__partners-container">
+                <div class="section__partner-item">
+                    <img src="images/partner1.png" alt="Partner 1">
+                </div>
+                <div class="section__partner-item">
+                    <img src="images/partner2.png" alt="Partner 2">
+                </div>
+                <div class="section__partner-item">
+                    <img src="images/partner3.png" alt="Partner 3">
+                </div>
+                <div class="section__partner-item">
+                    <img src="images/partner4.png" alt="Partner 4">
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="section__home-info">
+        <div class="reveal">
+            <div class="section__title-container">
+                <h1>How can we help you?</h1>
+            </div>
+            <!-- Block 1: Left Text / Right Image -->
+            <div class="section__box-container">
+                <div class="section__container-left-box">
+                    <h2>Top Residential Sales Last 5 Years</h2>
+                    <p>We helped nearly 90 clients in 2021, and closed 28.5 million in sales! Our team works hard everyday to grow and learn, so that we may continue to excel in our market.</p>
+                </div>
+                <div class="section__container-right-box">
+                    <img src="images/info1.png" alt="Sales Info">
+                </div>
+            </div>
+
+            <!-- Block 2: Left Image / Right Text -->
+            <div class="section__box-container reverse">
+                <div class="section__container-right-box">
+                    <h2>Don't Just List It...</h2>
+                    <p>Get it SOLD! We exhaust every avenue to ensure our listings are at the fingertips of every possible buyer, getting you top dollar for your home.</p>
+                </div>
+                <div class="section__container-left-box">
+                    <img src="images/info2.png" alt="Team Growth">
+                </div>
+            </div>
+
+            <!-- Block 3: Left Text / Right Image -->
+            <div class="section__box-container">
+                <div class="section__container-left-box">
+                    <h2>Guide to Buyers</h2>
+                    <p>Nobody knows the market like we do. Enjoy having a pro at your service. Market analysis, upgrades lists, contractors on speed dial, & more!</p>
+                </div>
+                <div class="section__container-right-box">
+                    <img src="images/info3.png" alt="Sales Info">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+
+    <section id="search-listings">
+        <div class="reveal">
+            <div class="search-listings__title-container">
+                <h1>FIND YOUR DREAM HOME</h1>
+            </div>
+                <div class="search-listings__container">
+                    <div class="search-listings__wrapper-form">
+                        <!--<h1>Search Listing</h1>-->
+                        <form class="search-listings__form">
+                            <!--Column-->
+                            <div class="search-listings__form-column">
+                                <select name="location">
+                                    <option>Location</option>
+                                </select>
+                                <select name="type">
+                                    <option>Type</option>
+                                </select>
+                                <select name="sort">
+                                    <option>Sort By</option>
+                                </select>
+                            </div>
+
+                            <div class="search-listings__form-column">
+                                <select name="bedrooms">
+                                    <option>Bedrooms</option>
+                                </select>
+                                <select name="baths">
+                                    <option>Baths</option>
+                                </select>
+                                <input type="text" placeholder="Min Price">
+                                <input type="text" placeholder="Max Price">
+                            </div>
+
+                            <button type="submit">Search Now</button>
+                                
+                        </form>
+
+
+                    </div>
+                </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="section__gallery-container"> <!--container-->
+        <div class="reveal">
+            <div class="gallery__title-container">
+                <h1>CHOOSE YOUR PROPERTY OR LOCATION</h1>
+                <p>Start your search with confidence—your ideal property isn’t just a place, it’s a foundation for your future. From peaceful neighborhoods to vibrant communities, the right location sets the tone for how you live, work, and grow. Choose with purpose, and let your next move reflect the lifestyle you truly deserve.</p>
+            </div>
+
+            <div class="photo-gallery">
+                <!--Column-->
+                <div class="section-gallery__column">
+                    <div class="gallery__item">
+                        <div class="gallery_item-title">
+                            <h1>DUPLEX</h1>
+                        </div>
+                        <img src="images/gallery1.png" alt="Gallery Image 1">
+                    </div>
+                    <div class="gallery__item">
+                        <div class="gallery_item-title">
+                            <h1>CONDO</h1>
+                        </div>
+                        <img src="images/gallery2.png" alt="Gallery Image 1">
+                    </div>
+                    <div class="gallery__item">
+                        <div class="gallery_item-title">
+                            <h1>SINGLE-FAMILY HOMES</h1>
+                        </div>
+                        <img src="images/gallery3.png" alt="Gallery Image 1">
+                    </div>
+                </div>
+
+                <!--Column-->
+                <div class="section-gallery__column">
+                    <div class="gallery__item">
+                        <div class="gallery_item-title">
+                            <h1>TOWNHOUSES</h1>
+                        </div>
+                        <img src="images/gallery4.png" alt="Gallery Image 1">
+                    </div>
+                    <div class="gallery__item">
+                        <div class="gallery_item-title">
+                            <h1>APARTMENT</h1>
+                        </div>
+                        <img src="images/gallery5.png" alt="Gallery Image 1">
+                    </div>
+                    <div class="gallery__item">
+                        <div class="gallery_item-title">
+                            <h1>TOWNHOUSES</h1>
+                        </div>
+                        <img src="images/gallery6.png" alt="Gallery Image 1">
+                    </div>
+                </div>
+                
+            </div>
+
+        </div>
+    </section>
+
+    <section id="section__services">
+        <div class="reveal">
+            <div class="section__title-container">
+                <h1>Our Services</h1>
+            </div>
+
+        <div class="section__services-container">
+            <div class="section__card-container">
+                <div class="image-wrapper">
+                <img src="images/services1.png" alt="Service 1">
+                    <div class="section__card-overlay">
+                        <h1><i class='bx bx-check-circle'></i></h1>
+                        <p>Nervous about your property adventure? Don’t be. Whether you're getting ready to buy or sell your residence, looking at investment properties, or just curious about the markets, our team ensures you get the best experience possible!</p>
+                    </div>
+                </div>
+                    <h2>Real Estate Done Right</h2>
+            </div>
+
+            <div class="section__card-container">
+                <div class="image-wrapper">
+                <img src="images/services2.png" alt="Service 1">
+                    <div class="section__card-overlay">
+                        <h1><i class='bx  bx-building-house' ></i></h1>
+                        <p>If you have questions about affordability, credit, and loan options, trust us to connect you with the right people to get the answers you need in a timely fashion. We make sure you feel confident and educated every step of the way.</p>
+                    </div>
+                </div>
+                
+                    <h2>Commercial & Residential</h2>
+            </div>
+
+            <div class="section__card-container">
+                <div class="image-wrapper">
+                <img src="images/services3.png" alt="Service 1">
+                    <div class="section__card-overlay">
+                        <h1><i class='bx bx-cog'></i></h1>
+                        <p>If you have questions about affordability, credit, and loan options, trust us to connect you with the right people to get the answers you need in a timely fashion. We make sure you feel confident and educated every step of the way.</p>
+                    </div>
+                </div>
+                
+                    <h2>Rely on Expertise</h2>
+            </div>
+        </div>
+        
+        </div>
+    </section>
+
+    <section id="section__contact">
+        <div class="reveal">
+            <div class="section__title-container">
+                <h1>Let's Connect</h1>
+            </div>
+            <div class="section__contact-container">
+                <!-- Form -->
+                <div class="section__contact-form">
+                    <h4>Send us a message</h4>
+                    <input type="text" placeholder="Name" required>
+                    <input type="email" placeholder="Email" required>
+                    <textarea placeholder="Your Message" required></textarea>
+                    <button type="submit">Send Message</button>
+                </div>
+
+                <!-- Google Map iFrame -->
+                <div class="section__google-map">
+                    <div class="map-wrapper">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d387190.27990639226!2d-74.25986668734347!3d40.69767006413244!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQxJzUxLjYiTiA3NMKwMTUnMjguMiJX!5e0!3m2!1sen!2sus!4v1691930400000!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="section__footer">
+        <div class="reveal">
+            <div class="footer__logo-container">
+                <img src="images/logo-black.png" alt="Marci Metzger Logo" class="footer__logo">
+                <div class="footer__links-container">
+                <h4>Follow us</h4>
+                    <ul class="footer__links-list">
+                        <li><a href="#"><i class='bx bxl-facebook-circle'></i></a></li>
+                        <li><a href="#"><i class='bx bxl-instagram-alt'></i></a></li>
+                        <li><a href="#"><i class='bx bxl-linkedin-square'></i></a></li>
+                        <li><a href="#"><i class='bx bxl-yelp' ></i></a></li>
+                        <li><a href="#"><i class='bx bxl-whatsapp' ></i></a></li>
+                    </ul>
+                </div>
+
+                <h3>Marci Metzger - THE RIDGE REALTY GROUP</h3>
+                <h4>3190 HW-160, Suite F, Pahrump, Nevada 89048, United States</h4>
+
+            </div>
+
+            <div class="footer__container">
+                <div class="footer__page-links-1">
+                    <h3>PAGES</h3>
+                    <ul class="footer__page-list">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Listing</a></li>
+                        <li><a href="#">Let's Move</a></li>
+                        <li><a href="#">About</a></li>
+                    </ul>
+                    
+                </div>
+
+                <div class="footer__page-links-2">
+                    <h3>CONTACT US</h3>
+                    <ul class="footer__page-list">
+                        <li><a href="#"><i class='bx bxs-phone'></i> (206) 919-6886</a></li>
+                        <li><a href="#"><i class='bx bxl-whatsapp'></i> +1 425-941-2560</a></li>
+                        
+                    </ul>
+                </div>
+
+                <div class="footer__page-links-3">
+                    <h3>OFFICE HOURS</h3>
+                    <ul class="footer__page-list">
+                        <li>Open daily</li>
+                        <li>8:00 am - 7:00 pm</li>
+                    </ul>
+                </div>
+
+                
+            </div>
+            <p>&copy; 2023 Marci Metzger Homes. All rights reserved.</p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
